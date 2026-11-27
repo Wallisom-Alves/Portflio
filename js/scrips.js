@@ -38,3 +38,12 @@ links.forEach(function (link) {
     menu.classList.remove("aberto"); // Remove a classe: o menu se fecha
   });
 });
+
+//Alternar tema
+const tema = document.querySelector("#alternar-tema");
+
+console.log(tema);
+
+tema.addEventListener("click", function(){
+  document.body.classList.toggle("claro");
+});
