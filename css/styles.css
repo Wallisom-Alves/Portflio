@@ -19,6 +19,16 @@
     --fonte-texto: 'Inter', system-ui, sans-serif;
     --fonte-mono: 'JetBrains Mono', 'monospace'
 }
+.claro{
+  --cor-fundo: #faf6ef;
+  --cor-fundo-alt: #f1eadf;
+  --cor-borda: #e6dac3;
+  --cor-texto: #7a5c2e;
+  --cor-texto-variacao: #B08D57; 
+  --cor-primaria: #B08D57;
+  --cor-primaria-clara: #B08D57;
+  --cor-texto-suave: #1f2937;
+}
 /*=================================*/
 /*Limpa as margens e espaçamentos da página*/
 * {
@@ -167,6 +177,13 @@ a {
 }
 .nome span{
     color: var(--cor-texto);
+}
+
+.alternar-tema{
+  font-size: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
 }
 /*=================================*/
 
@@ -447,13 +464,16 @@ background-color: rgba(245,247,250,0.85);
 .contato .tag-secao {
   background-color: rgba(255, 255, 255, 0.1); /*Sobrescreve o fundo padrão da etiqueta por um tom claro e translúcido, adequado ao fundo escuro*/
 }
+.claro .contato .tag-secao{
+  background-color: var(--cor-texto-variacao);
+}
 
 .contato .titulo-secao {
   color: var(--cor-primaria); /*Sobrescreve a cor do título para branco, já que o padrão é escuro*/
 }
 
 .contato .subtitulo-secao {
-  color: rgba(255, 255, 255, 0.6); /*Branco com transparência, criando um texto mais suave que o título*/
+  color: var(--cor-texto); /*Branco com transparência, criando um texto mais suave que o título*/
   margin: 0 auto 40px; /*Centraliza o bloco e adiciona espaço abaixo dele*/
 }
 
@@ -482,6 +502,11 @@ background-color: rgba(245,247,250,0.85);
   transition: border-color 0.2s ease, color 0.2s ease; /*Anima suavemente a cor e o contorno no hover*/
 }
 
+.claro .redes-sociais a {
+  color: var(--cor-texto-suave);
+  border-color: var(--cor-texto-suave);
+}
+
 .redes-sociais a:hover {
   border-color: var(--cor-primaria); /*Contorno destaca na cor de destaque do site ao passar o mouse*/
   color: var(--cor-primaria); /*Texto acompanha a mesma cor*/
@@ -491,6 +516,10 @@ background-color: rgba(245,247,250,0.85);
   font-size: 0.8rem; /*Tamanho pequeno, discreto*/
   color: rgba(255, 255, 255, 0.4); /*Branco bem apagado, o elemento de menor destaque da seção*/
   font-family: var(--fonte-mono); /*Fonte monoespaçada, reforçando a estética de código*/
+}
+
+.claro .rodape-texto{
+  color: var(--cor-texto-suave);
 }
 /* --------------------------------------------------------------------------
    BOTÃO DO MENU MOBILE (HAMBÚRGUER)
